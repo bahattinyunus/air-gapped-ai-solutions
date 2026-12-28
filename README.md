@@ -3,6 +3,10 @@
 <img src="assets/sovereign_banner.svg" alt="Sovereign AI Gateway Banner" width="100%">
 
 # 🛡️ SOVEREIGN AI & DEFENSE-GRADE AIR-GAPPED SUITE
+
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ### *Kurumsal Egemenlik, Hava Boşluklu Çıkarım, DLP ve Prompt Guard Güvenlik Mimarisi*
 
 [![CI Suite](https://img.shields.io/github/actions/workflow/status/bahattinyunus/Izole-YZ-Cozumleri/ci.yml?branch=main&style=for-the-badge&logo=github&label=CI%20BUILD)](https://github.com/bahattinyunus/Izole-YZ-Cozumleri/actions)
